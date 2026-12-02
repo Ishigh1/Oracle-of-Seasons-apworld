@@ -3,7 +3,7 @@
 ## Required Software
 
 - [Oracle of Seasons .apworld](https://github.com/Ishigh1/Oracle-of-Seasons-apworld/releases/latest)
-- [Bizhawk 2.10 (x64)](https://tasvideos.org/BizHawk/ReleaseHistory)
+- [Bizhawk](https://tasvideos.org/BizHawk/ReleaseHistory)
 - Your legally obtained Oracle of Seasons US ROM file
 
 ## Other important guides
